@@ -1,0 +1,7 @@
+# Ignore the virtual environment folder
+venv/
+.env
+
+# Ignore temporary notebook checkpoints
+.ipynb_checkpoints
+__pycache__/
